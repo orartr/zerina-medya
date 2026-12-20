@@ -1,0 +1,12 @@
+{
+  "name": "Zerina Medya",
+  "slug": "zerina-medya",
+  "description": "Koyu tema, cam efektli ürün tanıtımı, özellikler ve fiyatlandırma tabloları.",
+  "primaryColorHex": "#4F46E5",
+  "accentColorHex": "#06B6D4",
+  "backgroundColorHex": "#0B0F1A",
+  "fontFamily": "Space Grotesk",
+  "customDomain": "",
+  "blockCount": 3,
+  "blocksJsonPreview": "[{\"id\":\"blk_0_32af95\",\"type\":\"HERO\",\"title\":\"Yeni Başlık Bölümü\",\"subtitle\":\"Ziyaretçilerinizi etkileyen kısa ve net bir açıklama yazın.\",\"body\":\"\",\"ctaText\":\"Başlayın\",\"ctaUrl\":\"#iletisim\",\"bgColorHex\":\"#4F46E5\",\"textColorHex\":\"#FFFFFF\",\"imageKey\":\"saas\",\"imageUrl\":\"\",\"items\":[],\"visible\":true,\"orderIndex\":0},{\"id\":\"blk_1_e0790c\",\"type\":\"FEATURES\",\"title\":\"Neden Biz?\",\"subtitle\":\"Sizi öne çıkaran temel değerler\",\"body\":\"\",\"ctaText\":\"\",\"ctaUrl\":\"\",\"bgColorHex\":\"#FFFFFF\",\"textColorHex\":\"#0F172A\",\"imageKey\":\"\",\"imageUrl\":\"\",\"items\":[\"Hızlı Kurulum|Dakikalar içinde canlıya alın.\",\"Modern Tasarım|Mobil ve masaüstü tam uyumlu.\",\"Güvenilir Altyapı|GitHub Pages & ücretsiz SSL.\"],\"visible\":true,\"orderIndex\":1},{\"id\":\"blk_2_ff9d40\",\"type\":\"CONTACT\",\"title\":\"İletişim\",\"subtitle\":\"iletisim@siteniz.com\",\"body\":\"İstanbul, Türkiye\",\"ctaText\":\"E-Posta Gönder\",\"ctaUrl\":\"mailto:iletisim@siteniz.com\",\"bgColorHex\":\"#1E293B\",\"textColorHex\":\"#F8FAFC\",\"imageKey\":\"\",\"imageUrl\":\"\",\"items\":[],\"visible\":true,\"orderIndex\":2}]"
+}
